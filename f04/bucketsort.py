@@ -1,10 +1,10 @@
 # Bucket sort
 #
-# Best case:
-# Worst case:
-# Average case:
+# Best case: theta(n+k)
+# Worst case: theta(n^2)
+# Average case: theta(n+k+n^2/k)
 #
-# General runtime:
+# General runtime: O(n^2)
 
 
 def bucketSort(x, k):
