@@ -11,6 +11,11 @@
 # Build-max-heap: O(n)
 # Extract-max: O(lg(n))
 # Heapsort: O(n*lg(n))
+# Increase-Key: O(lg(n))
+# Insert: O(lg(n))
+#
+# (Repeated insert != Build-max-heap, running times
+# might differ depending on implementation)
 
 
 def maxHeapify(a, i):
@@ -52,6 +57,31 @@ def heapsort(a):
     return out[::-1]
 
 
+def increaseKey(a, x, k):
+    if k < x:
+        return "new key is smaller than old key"
+    for i in range(len(a)):
+        if a[i] == x:
+            a[i] = k
+            index = i + 1
+            break
+    while index > 1 and a[(index // 2) - 1] < a[index - 1]:
+        a[(index // 2) - 1], a[index - 1] = a[index - 1], a[(index // 2) - 1]
+        index = index // 2
+
+
+def insert(a, x):
+    # For heap structures with fixed length, heap overflow might occur
+    sentinel = -float("inf")
+    a.append(sentinel)
+    increaseKey(a, sentinel, x)
+
+
 a = [4, 1, 3, 2, 16, 9, 10, 14, 8, 7]
+b = a
+buildMaxHeap(b)
+increaseKey(b, 4, 15)
+insert(b, 11)
+print(b)
 
 print(heapsort(a))
