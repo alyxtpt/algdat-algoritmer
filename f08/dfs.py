@@ -1,6 +1,6 @@
 # Depth first search
 #
-# Runtime: O(V + E)
+# Runtime: theta(V + E)
 
 
 def dfs(G):
@@ -17,7 +17,7 @@ def dfsVisit(G, v, time):
     time += 1
     v.visited = time
     v.color = "grey"
-    for u in v.neighbours:  # Go through every edge recursively -> O(E)
+    for u in v.neighbours:  # Go through every edge recursively -> theta(E)
         if u.color == "white":
             u.parent = v
             dfsVisit(G, u, time)
