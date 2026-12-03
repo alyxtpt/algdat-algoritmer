@@ -31,7 +31,7 @@ class Node:
         self.order = None
         self.color = None
         self.parent = None
-        self.neighbours = None
+        self.neighbours = []
 
 
 class Graph:
