@@ -1,9 +1,14 @@
 # Prims algorithm
 #
 # Runtime: O(E*lg(V))
+#
 # O(V) + O(V) + V * O(lg(V)) + O(E) * O(lg(V)) =
 # O(V*lg(V)) + O(E*lg(V)) =
 # O(E*lg(V)), E >= V - 1 --> V = O(E) (For a connected graph)
+#
+# Sidenote: A Fibonacci heaps ExtractMin takes O(lg(V)) amortized time and,
+#           Insert and DecreaseKey take O(1). Therefore if Prims algorithm
+#           uses a Fibonacci heap, the runtime will be O(E + V*lg(V))
 
 
 def prim(G, w, r):
