@@ -1,5 +1,7 @@
 # Djikstra
 #
+# Can not be used on graphs with negative weights
+#
 # Runtime with sorted array: O(V^2 + E) = O(V^2)
 #
 # Runtime with Fibonacci heap: O(E + V*lg(V))

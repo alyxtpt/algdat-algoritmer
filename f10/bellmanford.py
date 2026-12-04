@@ -1,5 +1,8 @@
 # Bellman Ford
 #
+# Can be used on graphs with negative weights
+# and detect negative cycles
+#
 # Runtime: O(V^2 + V*E), O(VE) when |E| = Omega(|V|) (bigger or equal to a MST)
 #
 # theta(V) + O(V + E) * (V - 1) + O(V + E) =
